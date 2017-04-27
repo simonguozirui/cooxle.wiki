@@ -13,3 +13,20 @@
 * Follow other people
 * View followers and following
 * Create User Profile
+* Mobile Compatible
+
+### Sprint 1:
+* Set up database
+* Decide on the framework
+* Create Nav Bar
+* Polish Log In and Sign Up page
+Complete: 100%
+
+
+### Sprint 2:
+### Sprint 3:
+### Sprint 4:
+### Sprint 5:
+* Polish the website
+* Fix any bug remaining
+* Test on mobile
