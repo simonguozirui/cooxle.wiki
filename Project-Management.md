@@ -25,9 +25,22 @@ Complete: 100%
 
 
 ### Sprint 2:
+
+Complete: 
+
 ### Sprint 3:
+
+Complete: 
+
 ### Sprint 4:
+
+Complete: 
+
+
 ### Sprint 5:
 * Polish the website
 * Fix any bug remaining
 * Test on mobile
+
+Complete: 
+
