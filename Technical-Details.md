@@ -1,2 +1,12 @@
 Frameworks Used:
-* [MATERIAL DESIGN LITE](https://getmdl.io/)
+
+Front-End:
+* [Bulma](http://bulma.io/)
+* Jquery
+* CSS3
+* HTML5
+
+Back-End:
+* PHP
+* SQL
+* Nginx Server
