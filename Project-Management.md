@@ -1,6 +1,6 @@
-##Product Backlog
+## Product Backlog
 
-####Based on the user stories, we decide to make a game that fits users' demand and more interactive. List of Features:
+#### Based on the user stories, we decide to make a game that fits users' demand and more interactive. List of Features:
 
 * Log In/Sign Up Page
 * Secure Log in/Log out
