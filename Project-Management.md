@@ -20,6 +20,7 @@
 * Decide on the framework
 * Create Nav Bar
 * Polish Log In and Sign Up page
+
 Complete: 100%
 
 
