@@ -1,12 +1,12 @@
-Frameworks Used:
+## Frameworks Used:
 
-Front-End:
+#### Front-End:
 * [Bulma](http://bulma.io/)
 * Jquery
 * CSS3
 * HTML5
 
-Back-End:
+#### Back-End:
 * PHP
 * SQL
 * Nginx Server
