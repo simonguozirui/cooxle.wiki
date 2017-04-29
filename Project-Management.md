@@ -23,6 +23,9 @@
 
 Complete: 100%
 
+### Sprint 1 review:
+
+We now understand the given code and how it functions. We have consistent styling and working account system.
 
 ### Sprint 2:
 
