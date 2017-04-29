@@ -1,6 +1,7 @@
 ## Product Backlog
 
-#### Based on the user stories, we decide to make a game that fits users' demand and more interactive. List of Features:
+#### Based on the user stories, we decide to make a social media that fits users' demand
+List of Features:
 
 * Log In/Sign Up Page ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Secure Log in/Log out ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
