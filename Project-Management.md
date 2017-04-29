@@ -3,13 +3,13 @@
 #### Based on the user stories, we decide to make a game that fits users' demand and more interactive. List of Features:
 
 * Log In/Sign Up Page ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
-* Secure Log in/Log out
-* Create and Publish tweets 
-* Add Hashtag/labels
-* Search Tweets Based on hashtag/labels
+* Secure Log in/Log out ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
+* Create and Publish tweets ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
+* Add Hashtag/labels ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
+* Search Tweets Based on hashtag/labels ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Help Page
 * About Page
-* Nice logo
+* Nice logo ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Follow other people
 * View followers and following
 * Create User Profile
