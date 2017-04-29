@@ -2,7 +2,7 @@
 
 #### Based on the user stories, we decide to make a game that fits users' demand and more interactive. List of Features:
 
-* Log In/Sign Up Page ![Completed](https://cdn3.iconfinder.com/data/icons/glypho-generic-icons/64/checkmark-big-128.png)
+* Log In/Sign Up Page ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Secure Log in/Log out
 * Create and Publish tweets 
 * Add Hashtag/labels
