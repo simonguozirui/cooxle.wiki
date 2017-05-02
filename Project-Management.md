@@ -35,6 +35,10 @@ We now understand the given code and how it functions. We have consistent stylin
 * Search posts by tag or username
 * Show username in post
 
+### Sprint 2 review
+
+We are starting to improve the code and make simple enhancements. We still need to create a follower/following system and the ability to like posts. 
+
 Complete: 100%
 
 ### Sprint 3:
