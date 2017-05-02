@@ -30,7 +30,12 @@ We now understand the given code and how it functions. We have consistent stylin
 
 ### Sprint 2:
 
-Complete: 
+* Implement security measures to prevent XSS (cross site scripting) attacks
+* Post posts with ease and clean CSS
+* Search posts by tag or username
+* Show username in post
+
+Complete: 100%
 
 ### Sprint 3:
 
