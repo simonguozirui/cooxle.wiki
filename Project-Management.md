@@ -8,8 +8,7 @@ List of Features:
 * Create and Publish tweets ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Add Hashtag/labels ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Search Tweets Based on hashtag/labels ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
-* Help Page
-* About Page
+* Help & About Page
 * Nice logo ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Follow other people
 * View followers and following
@@ -42,6 +41,10 @@ We are starting to improve the code and make simple enhancements. We still need 
 Complete: 100%
 
 ### Sprint 3:
+
+* Add about page
+* Create Logo
+* Fix unstable log in/Session Problem
 
 Complete: 
 
