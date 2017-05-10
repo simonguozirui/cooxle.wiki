@@ -45,13 +45,22 @@ Complete: 100%
 * Add about page
 * Create Logo
 * Fix unstable log in/Session Problem
+* Individual user Profile set up
 
 Complete: 
+
+### Sprint 3 review
 
 ### Sprint 4:
 
+* Like Posts
+* Follow other people
+* Check follower number
+* Username, Post Number, Follower Number on user page.
+
 Complete: 
 
+### Sprint 4 review
 
 ### Sprint 5:
 * Polish the website
