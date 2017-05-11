@@ -68,6 +68,7 @@ Complete:
 * Polish the website
 * Fix any bug remaining
 * Test on mobile
+* Deploy on server
 
 Complete: 
 
