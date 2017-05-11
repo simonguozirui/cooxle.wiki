@@ -14,6 +14,7 @@ List of Features:
 * View followers and following
 * Create User Profile
 * Mobile Compatible
+* Deployed Online
 
 ### Sprint 1:
 * Set up database
@@ -50,6 +51,9 @@ Complete: 100%
 Complete: 100%
 
 ### Sprint 3 review
+
+We had made documentation(about page) for the project, as well as fixing the unstable login problem. The website is also polished. We still need to create a follower/following system and the ability to like posts. 
+
 
 ### Sprint 4:
 
