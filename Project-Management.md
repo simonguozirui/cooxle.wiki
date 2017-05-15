@@ -8,7 +8,7 @@ List of Features:
 * Create and Publish tweets ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Add Hashtag/labels ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Search Tweets Based on hashtag/labels ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
-* Help & About Page
+* Help & About Page ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Nice logo ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Follow other people
 * View followers and following
