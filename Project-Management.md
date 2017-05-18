@@ -73,6 +73,7 @@ We spent a lot of figuring out how to create the like and comment system.
 
 ### Sprint 5:
 * Polish the website 
+* Comment on other posts
 * Move search into Nav bar ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Fix any bug remaining
 * Edit User Profile
