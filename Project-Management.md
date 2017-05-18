@@ -62,8 +62,7 @@ We had made documentation(about page) for the project, as well as fixing the uns
 * Like Posts ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Follow other people
 * Add Help Page ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
-* Check follower number 
-* Individual user Profile content
+* Individual user Profile content ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Username, Post Number, Follower & Following Number on user page. ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Word Count while posting ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 
@@ -76,6 +75,7 @@ We spent a lot of figuring out how to create the like and comment system.
 * Polish the website 
 * Move search into Nav bar ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Fix any bug remaining
+* Edit User Profile
 * Test on mobile
 * Deploy on server
 
