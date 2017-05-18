@@ -64,7 +64,7 @@ We had made documentation(about page) for the project, as well as fixing the uns
 * Add Help Page ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Check follower number 
 * Individual user Profile content
-* Username, Post Number, Follower Number on user page.
+* Username, Post Number, Follower & Following Number on user page. ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Word Count while posting ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 
 Complete: 
@@ -74,7 +74,7 @@ We spent a lot of figuring out how to create the like and comment system.
 
 ### Sprint 5:
 * Polish the website 
-* Move search into Nav bar
+* Move search into Nav bar ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Fix any bug remaining
 * Test on mobile
 * Deploy on server
