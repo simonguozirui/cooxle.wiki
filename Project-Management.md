@@ -65,6 +65,7 @@ We had made documentation(about page) for the project, as well as fixing the uns
 * Check follower number 
 * Individual user Profile content
 * Username, Post Number, Follower Number on user page.
+* Word Count while posting ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 
 Complete: 
 
