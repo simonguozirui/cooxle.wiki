@@ -10,6 +10,7 @@ List of Features:
 * Search Tweets Based on hashtag/labels ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Help & About Page ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Nice logo ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
+* Word Count while posting ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Follow other people
 * View followers and following
 * Create User Profile 
