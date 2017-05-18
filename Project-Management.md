@@ -12,7 +12,7 @@ List of Features:
 * Nice logo ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Word Count while posting ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Follow other people
-* View followers and following
+* View followers and following Number ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Create User Profile 
 * Mobile Compatible ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Deployed Online
