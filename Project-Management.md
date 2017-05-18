@@ -12,15 +12,16 @@ List of Features:
 * Nice logo ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Follow other people
 * View followers and following
-* Create User Profile
-* Mobile Compatible
+* Create User Profile 
+* Mobile Compatible ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Deployed Online
+* Comment on other users' posts
 
 ### Sprint 1:
-* Set up database
-* Decide on the framework
-* Create Nav Bar
-* Polish Log In and Sign Up page
+* Set up database ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
+* Decide on the framework ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
+* Create Nav Bar ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
+* Polish Log In and Sign Up page ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 
 Complete: 100%
 
@@ -30,11 +31,11 @@ We now understand the given code and how it functions. We have consistent stylin
 
 ### Sprint 2:
 
-* Implement security measures to prevent XSS (cross site scripting) attacks
-* Post posts with ease and clean CSS
-* Search posts by tag or username
-* Show username in post
-
+* Implement security measures to prevent XSS (cross site scripting) attacks ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
+* Post posts with ease and clean CSS ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
+* Search posts by tag or username ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
+* Show username in post ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
+ 
 ### Sprint 2 review
 
 We are starting to improve the code and make simple enhancements. We still need to create a follower/following system and the ability to like posts. 
@@ -43,10 +44,10 @@ Complete: 100%
 
 ### Sprint 3:
 
-* Add about page
-* Create Logo
-* Fix unstable log in/Session Problem
-* Individual user Profile layout
+* Add about page ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
+* Create Logo ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
+* Fix unstable log in/Session Problem ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
+* Individual user Profile layout ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 
 Complete: 100%
 
@@ -57,19 +58,21 @@ We had made documentation(about page) for the project, as well as fixing the uns
 
 ### Sprint 4:
 
-* Like Posts
+* Like Posts ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Follow other people
-* Add Help Page
-* Check follower number
+* Add Help Page ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
+* Check follower number 
 * Individual user Profile content
 * Username, Post Number, Follower Number on user page.
 
 Complete: 
 
 ### Sprint 4 review
+We spent a lot of figuring out how to create the like and comment system.
 
 ### Sprint 5:
-* Polish the website
+* Polish the website 
+* Move search into Nav bar
 * Fix any bug remaining
 * Test on mobile
 * Deploy on server
