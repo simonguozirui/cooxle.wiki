@@ -13,7 +13,7 @@
 * SQL
 * Apache Server
 * Hosted on AWS EC-S2 Server
-* Connected with domain
+* Connected with domain through Route 53
 
 ## Code References:
 * [Mr.Hoel's sample code](https://drive.google.com/file/d/0B-67aGL87ij3c2RtS0JvWUtDR3c/view)
