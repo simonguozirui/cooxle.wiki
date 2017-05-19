@@ -19,3 +19,4 @@
 * [Mr.Hoel's sample code](https://drive.google.com/file/d/0B-67aGL87ij3c2RtS0JvWUtDR3c/view)
 * [AWS EC2 Setup Tutorial](https://www.youtube.com/watch?v=wNr7YqjjzOY)
 * [Domain Connection with AWS EC2 & Route 53 Tutorial](http://techgenix.com/namecheap-aws-ec2-linux/)
+* [How to set up phpmyadmin on EC2](https://www.liquidweb.com/kb/how-to-install-and-configure-phpmyadmin-on-ubuntu-14-04/)
