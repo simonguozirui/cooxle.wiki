@@ -1,4 +1,4 @@
-## Frameworks Used:
+
 
 #### Front-End:
 * [Bulma CSS Framework](http://bulma.io/)
