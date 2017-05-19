@@ -69,7 +69,7 @@ We had made documentation(about page) for the project, as well as fixing the uns
 Complete: 80%
 
 ### Sprint 4 review
-We spent a lot of figuring out how to create the like and comment system. 
+We spent a lot of figuring out how to create the like and comment system. We also add small enhancement such as the character count system to help users post. We also created the layout of individual's profile. Unfortunately, like is not working stabily, and we could not get follow to work.
 
 ### Sprint 5:
 * Polish the website ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
@@ -84,6 +84,12 @@ We spent a lot of figuring out how to create the like and comment system.
 Complete: 85%
 
 ### Sprint 5 review
+We polished many details of cooxle, including about page, nav bar, user profile pictures, editing user profile, and post layouts. We moved the search bar to the nav bar to make it look pretty. We tested the entire platform and fix any remaining bugs. Finally, we published the project on AWS with a domain we got from NameCheap.
 
+### Remaining Features to work on:
+* Comment on other posts 
+* Stable Like System
+* Follow other users
+* See posts only from users followed 
 
-##Burndown Chart
+## Burndown Chart
