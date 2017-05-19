@@ -11,7 +11,7 @@ Before we started any coding, we spent about 45 minutes discussing how to divide
 
 ### User Stories
 We brainstormed some ideas on a social media.
-* User Story #1: As I am a 15-year-old, I want a social media that I can see what all my friends are doing. 
+* User Story #1: As I am a 15-year-old, I want to see what all my friends are doing. 
 * User Story #2: As I am a 25-year-old, I want a clean social media that I can search trending tags.
 * User Story #3: As I am a 70-year-old, I want to a social media easy and friendly to operate.
 
