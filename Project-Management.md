@@ -2,7 +2,7 @@
 * **Simon Guo** - Front-End Developer, UX/UI Developer, Back End Developer, Deploy Server
 * **Nicholas O'Brien** - Chief Back End Developer, Front-End & UX Developer
 
-## Project Management Method
+### Project Management Method
 We are using [Agile Scrum](https://en.wikipedia.org/wiki/Scrum_(software_development)) software development life cycle.
 We use Github and git to keep version controlled and risk managed.
 
