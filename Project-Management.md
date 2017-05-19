@@ -110,3 +110,4 @@ We polished many details of cooxle, including about page, nav bar, user profile 
 * See posts only from users followed 
 
 ## Burndown Chart
+[![Snip20170519_57.png](https://s24.postimg.org/p4tcwqbg5/Snip20170519_57.png)](https://postimg.org/image/5mypgsei9/)
