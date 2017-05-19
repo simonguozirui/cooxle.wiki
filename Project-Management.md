@@ -13,9 +13,9 @@ List of Features:
 * Word Count while posting ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Follow other people
 * View followers and following Number ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
-* Create User Profile 
+* Create User Profile ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Mobile Compatible ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
-* Deployed Online
+* Deployed Online ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Comment on other users' posts
 
 ### Sprint 1:
@@ -66,19 +66,23 @@ We had made documentation(about page) for the project, as well as fixing the uns
 * Username, Post Number, Follower & Following Number on user page. ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Word Count while posting ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 
-Complete: 
+Complete: 80%
 
 ### Sprint 4 review
-We spent a lot of figuring out how to create the like and comment system.
+We spent a lot of figuring out how to create the like and comment system. 
 
 ### Sprint 5:
-* Polish the website 
-* Comment on other posts
+* Polish the website ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
+* Comment on other posts 
+* Show user profile pictures at post/profile/navbar ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 * Move search into Nav bar ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
-* Fix any bug remaining
-* Edit User Profile
-* Test on mobile
-* Deploy on server
+* Fix any bug remaining ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
+* Edit User Profile ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
+* Test on mobile ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
+* Deploy on server ![Completed](http://www.fukushima.news/Images/Green-Checkmark.svg)
 
-Complete: 
+Complete: 85%
+
+### Sprint 5 review
+
 
