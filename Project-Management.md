@@ -1,3 +1,20 @@
+### Team Structure
+* **Simon Guo** - Front-End Developer, UX/UI Developer, Back End Developer, Deploy Server
+* **Nicholas O'Brien** - Chief Back End Developer, Front-End & UX Developer
+
+## Project Management Method
+We are using [Agile Scrum](https://en.wikipedia.org/wiki/Scrum_(software_development)) software development life cycle.
+We use Github and git to keep version controlled and risk managed.
+
+### Sprint Planning Meeting
+Before we started any coding, we spent about 45 minutes discussing how to divide the workload and plan what we are focusing on each stage.
+
+### User Stories
+We brainstormed some ideas on a social media.
+* User Story #1: As I am a 15-year-old, I want a social media that I can see what all my friends are doing. 
+* User Story #2: As I am a 25-year-old, I want a clean social media that I can search trending tags.
+* User Story #3: As I am a 70-year-old, I want to a social media easy and friendly to operate.
+
 ## Product Backlog
 
 #### Based on the user stories, we decide to make a social media that fits users' demand
